@@ -1,7 +1,7 @@
 {
-  "versao": "2.12.0",
-  "sha256": "832a62982b09c7c7e9f64a60c520c2f429f24b742d1079ac9c84b986a53b1088",
-  "assinatura": "2hXYe48da5EjhDlUKGPQQCh8WnmxTtBPXoxs7RDpgPfCCLin7Xypzcm6p1jxIxsPrb0WddLarlJlCf9awpMFDQ==",
-  "novidades": "- Menu inicial novo, com a vista do lobby e o relógio gigante.\n- Botão \"Entrar no Chronos\", que vai direto para o servidor salvo na sua lista.\n- Esta tela: mostra a atualização chegando e o que mudou.",
-  "assinatura_novidades": "pEennAfH+A9udNH0Lk2B2Sp73Bdtw5z3coxrGONRjFHboR3Co4oHIeFdO8o0Ay6nd/6smHYLu4l4ZjhscqOwCA=="
+  "versao": "2.13.0",
+  "sha256": "27351b674af75acf1248b524ae1a8982debd1022f7414aeee9da75f6fd4c7c3d",
+  "assinatura": "rwTNKdxApspoezm4lV/RQdeXeEA8vhNdQyP7q8rQd7IJs+goaP+3WgTDH3HHqYaBl1qETPSIL/gsNnLlOvqGAQ==",
+  "novidades": "- Invocador: cinco invocações novas. Lobo de Corda, Golem de Caldeira, Corvo de Latão, Torreta a Vapor e Baú Andante.\n- Agora são até 3 invocações ativas por vez. Use uma delas de novo para liberar a vaga.\n- As invocações seguem você e nunca atacam seus amigos por conta própria.",
+  "assinatura_novidades": "IAnV1E8ZcACJ8JRkSRpFv8C3/QfXhVHUNIJEudaMJEgASiQ6p4dysHryUrVrH6iZHuj39K2QllKf5ji48O0SAw=="
 }
