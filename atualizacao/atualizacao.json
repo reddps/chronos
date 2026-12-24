@@ -1,7 +1,7 @@
 {
-  "versao": "2.23.0",
-  "sha256": "06d7a0ec5aeac809a4ce9630ae8efbd9698da6b19a24e0b89b6529f20dcd85eb",
-  "assinatura": "dq25vABjoqBOFgaUr5TGndntSzo+Zbtu2SjzX8a7HzO0VWPvD4n69pgr9gAo3kpxBXA2VKVKdV2m3+En04SUCA==",
-  "novidades": "- Mochilas! Pequena, média, grande e gigante. A tecla B abre; agachado e usando, ela vai para as costas. Cada um carrega até 3.\n- Invocador: chamar não gasta mana, mas os bichos ativos gastam aos poucos. No zero, todos somem.\n- Cada bicho tem a própria vida, e a torreta atira bem mais rápido.\n- Dois metais novos: Aetério (no lugar do diamante) e Cronita (no lugar da netherite), com ferramentas e armaduras 3D.\n- A Mina do Pulso ficou muito mais funda: agora são 14 andares, com elevador. Ela continua em testes com a equipe do servidor.",
-  "assinatura_novidades": "Le/11tTjdqS1z8O63PGme57nsy/9xEwdj9B4wRe/MioFW/8nB0lvaBXwJ+KeSu+/kN6WROLwTyq+8HyYCyGzDw=="
+  "versao": "2.24.0",
+  "sha256": "ee8f4900c1d348a4c8b3d603810a7b7ede781b4ec973881c14dc5e5458bcb9a9",
+  "assinatura": "iEOg5DTEbPmxggN6BJe6n8EBqEaO7UMrUh/zTIo1XpdOTGO6m8yxsUKJRXg1C63emUFDHUlpiOPqoafphdbgAA==",
+  "novidades": "- Raças! São 12: Humano, Elfo, Fada, Anão, Sereia, Feral, Anjo, Draconato, Slime, Vampiro, Golem e Oni. Algumas têm dois corações, cada um com o seu jeito de jogar.\n- Laboratório das Raças, no lobby: fale com a Dra. Dalhia Carmese, escolha uma espécie e experimente à vontade. Ela vale também na Oficina e na Arena. É só teste, seu personagem de verdade não muda.\n- Quem tem raça ganha a habilidade dela na tecla F e uma barra de estamina. No servidor, por enquanto, a equipe é quem dá a raça.\n- Cada item agora tem peso, e cada raça aguenta um tanto. O inventário mostra quanto você carrega; passou do limite, você fica bem mais lento.\n- A Mina do Pulso está aberta para todos. Cuidado: lá quem morre perde o que carregava, e a lava queima de verdade.",
+  "assinatura_novidades": "bYOUAhAWuBTcaml4JltlUuxJC7zs5848l/ayBTUWT1UB0X2tq5XUW1LhseiYKZDaojssdX848vNcZAloZgztCA=="
 }
