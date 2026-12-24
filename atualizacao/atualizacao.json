@@ -1,7 +1,7 @@
 {
-  "versao": "2.13.0",
-  "sha256": "27351b674af75acf1248b524ae1a8982debd1022f7414aeee9da75f6fd4c7c3d",
-  "assinatura": "rwTNKdxApspoezm4lV/RQdeXeEA8vhNdQyP7q8rQd7IJs+goaP+3WgTDH3HHqYaBl1qETPSIL/gsNnLlOvqGAQ==",
-  "novidades": "- Invocador: cinco invocações novas. Lobo de Corda, Golem de Caldeira, Corvo de Latão, Torreta a Vapor e Baú Andante.\n- Agora são até 3 invocações ativas por vez. Use uma delas de novo para liberar a vaga.\n- As invocações seguem você e nunca atacam seus amigos por conta própria.",
-  "assinatura_novidades": "IAnV1E8ZcACJ8JRkSRpFv8C3/QfXhVHUNIJEudaMJEgASiQ6p4dysHryUrVrH6iZHuj39K2QllKf5ji48O0SAw=="
+  "versao": "2.23.0",
+  "sha256": "06d7a0ec5aeac809a4ce9630ae8efbd9698da6b19a24e0b89b6529f20dcd85eb",
+  "assinatura": "dq25vABjoqBOFgaUr5TGndntSzo+Zbtu2SjzX8a7HzO0VWPvD4n69pgr9gAo3kpxBXA2VKVKdV2m3+En04SUCA==",
+  "novidades": "- Mochilas! Pequena, média, grande e gigante. A tecla B abre; agachado e usando, ela vai para as costas. Cada um carrega até 3.\n- Invocador: chamar não gasta mana, mas os bichos ativos gastam aos poucos. No zero, todos somem.\n- Cada bicho tem a própria vida, e a torreta atira bem mais rápido.\n- Dois metais novos: Aetério (no lugar do diamante) e Cronita (no lugar da netherite), com ferramentas e armaduras 3D.\n- A Mina do Pulso ficou muito mais funda: agora são 14 andares, com elevador. Ela continua em testes com a equipe do servidor.",
+  "assinatura_novidades": "Le/11tTjdqS1z8O63PGme57nsy/9xEwdj9B4wRe/MioFW/8nB0lvaBXwJ+KeSu+/kN6WROLwTyq+8HyYCyGzDw=="
 }
