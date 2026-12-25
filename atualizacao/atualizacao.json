@@ -1,7 +1,7 @@
 {
-  "versao": "2.24.0",
-  "sha256": "ee8f4900c1d348a4c8b3d603810a7b7ede781b4ec973881c14dc5e5458bcb9a9",
-  "assinatura": "iEOg5DTEbPmxggN6BJe6n8EBqEaO7UMrUh/zTIo1XpdOTGO6m8yxsUKJRXg1C63emUFDHUlpiOPqoafphdbgAA==",
-  "novidades": "- Raças! São 12: Humano, Elfo, Fada, Anão, Sereia, Feral, Anjo, Draconato, Slime, Vampiro, Golem e Oni. Algumas têm dois corações, cada um com o seu jeito de jogar.\n- Laboratório das Raças, no lobby: fale com a Dra. Dalhia Carmese, escolha uma espécie e experimente à vontade. Ela vale também na Oficina e na Arena. É só teste, seu personagem de verdade não muda.\n- Quem tem raça ganha a habilidade dela na tecla F e uma barra de estamina. No servidor, por enquanto, a equipe é quem dá a raça.\n- Cada item agora tem peso, e cada raça aguenta um tanto. O inventário mostra quanto você carrega; passou do limite, você fica bem mais lento.\n- A Mina do Pulso está aberta para todos. Cuidado: lá quem morre perde o que carregava, e a lava queima de verdade.",
-  "assinatura_novidades": "bYOUAhAWuBTcaml4JltlUuxJC7zs5848l/ayBTUWT1UB0X2tq5XUW1LhseiYKZDaojssdX848vNcZAloZgztCA=="
+  "versao": "2.26.0",
+  "sha256": "ccf3ddcc8dec67d6dfa0a1a490767f98f0d586b4506e0ba27b9958fd30f7c6ef",
+  "assinatura": "fAsCRZ0Zn30qeOyqR7dHvy4aMyEvccCFcXPsJtvKGTbB0LX0J8r0g29JHdqgaS0SSynjBN+qdAFFxgUQO/5aCw==",
+  "novidades": "- Profissões! Os mestres estão na praça da Ilha 1. Escolha até duas, entregue o que ele pedir e suba de nível. O Livro de Receitas mostra o que você já sabe fazer.\n- Lavoura e cozinha: muitas plantas novas para cultivar e pratos para preparar. Ferreiro, Caçador, Médico e Artesão também ganharam itens.\n- A Mina do Pulso voltou a ter monstros, do 4º andar para baixo. Quanto mais fundo, mais difícil. Vá em grupo.\n- Cervo de Cristal: o Ocultista faz um pergaminho que ensina a chamar um cervo para lutar ao seu lado. Os chifres vêm do cervo da mina.\n- Magia nova: muito mais mana e preços maiores. Invocações gastam mana enquanto estão ativas.\n- Águia Mecânica para o Caçador, o Hipogrifo livre para todos e alianças para quem quiser casar.",
+  "assinatura_novidades": "gEgWEG3ucagX1x1C5z7BJ41mtJ442aS2KQKuRyZKlAd5cnG814jgEqJ+fsKfz1c43xVS4ymtXaoSEx/W71CrDw=="
 }
