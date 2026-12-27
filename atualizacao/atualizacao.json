@@ -1,7 +1,7 @@
 {
-  "versao": "2.27.0",
-  "sha256": "5a88ba45e504ff1183a522906dd678e94b59196cfd7dd2c31db780d6ff559192",
-  "assinatura": "6eWgjvGL9tkSrJj6OwaMY3V1L70oCFEkJ/U+rFI+ZyoU57TGUACk3fi0zFuWTP6UgZaPKdYPnm0AsQUT/AGnCw==",
-  "novidades": "- Ferreiro: derreta os blocos brutos, bata o metal no ritmo certo e monte as peças na bigorna, com nome e assinatura. Armas, escudos e armaduras novas, de cobre a Cronita.\n- Frio, calor e sede: o inverno congela, a mina esquenta a cada andar e o cantil virou companheiro. Fogo e armadura ajudam no frio, e a de couro é a melhor.\n- Lavoura: regadores e aspersores por nível, fertilizantes, Vidro de Estufa novo e plantas que dão de novo depois da colheita.\n- Pesca com minigame: cada peixe tem a sua dificuldade.\n- Minerador nível 3, e a neve agora se acumula por cima dos blocos no inverno.\n- A Mira do Elfo dura 15 segundos e agora vale também para balas. Sem fôlego, não dá para correr nem pular.\n- /deitar para quem quiser descansar.",
-  "assinatura_novidades": "ffbA+G5sc8KRTUuLMD37HN7KMNm0MuWsMU4aKulL6+JG/U8r/5wQDmZ4G+XlCet2w0aX54EbcRAWomVdQy8VDA=="
+  "versao": "2.28.0",
+  "sha256": "01abebd51a2d82335626cd2a8e7395a8cbdf0c01f2d3754194756dac02b0aa7a",
+  "assinatura": "EvPockF+ogwz/1zF8sh//fSNErMJmid+lMH83ovn+dvu6TJnCfw/0E+T1NbUBd+7j2DLV3WMiRm/Q94xaNvOCA==",
+  "novidades": "- Profissões completas: feitiços e itens novos para cada uma, pedidos e vantagens por nível.\n- Doenças e machucados: o Médico diagnostica, trata, opera e prepara remédios e chás.\n- Taverneiro: Alambique, Chaleira e Barril com tela própria, mistura livre, muitas bebidas (também brasileiras), limão para plantar e um minigame diferente para cada bebida. Beber demais cobra o preço.\n- Cano de cobre: liga o alambique ou a chaleira aos barris.\n- Cozinha com muitos pratos novos, cada um com seu efeito.\n- Novo hobby de Bardo: toque para os outros e ponha a sua música nos feitiços.\n- Relógios, instrumentos, pistolas e armas novas, e o chicote com puxão.\n- Ocultista: cultivo de cristais e itens mágicos novos.\n- Itens agora aparecem na mão e no corpo (colar, amuletos, lanterna e relógios).",
+  "assinatura_novidades": "Z54LohxIT7JFdT3bSqOQrkLT/Y23+m0Jz3JKZMScRUYi6O7NiyOAC+0OLr83h4BsF/KLBgbCZ//oAV6e4B/3Cg=="
 }
