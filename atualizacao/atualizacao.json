@@ -1,7 +1,7 @@
 {
-  "versao": "2.26.0",
-  "sha256": "ccf3ddcc8dec67d6dfa0a1a490767f98f0d586b4506e0ba27b9958fd30f7c6ef",
-  "assinatura": "fAsCRZ0Zn30qeOyqR7dHvy4aMyEvccCFcXPsJtvKGTbB0LX0J8r0g29JHdqgaS0SSynjBN+qdAFFxgUQO/5aCw==",
-  "novidades": "- Profissões! Os mestres estão na praça da Ilha 1. Escolha até duas, entregue o que ele pedir e suba de nível. O Livro de Receitas mostra o que você já sabe fazer.\n- Lavoura e cozinha: muitas plantas novas para cultivar e pratos para preparar. Ferreiro, Caçador, Médico e Artesão também ganharam itens.\n- A Mina do Pulso voltou a ter monstros, do 4º andar para baixo. Quanto mais fundo, mais difícil. Vá em grupo.\n- Cervo de Cristal: o Ocultista faz um pergaminho que ensina a chamar um cervo para lutar ao seu lado. Os chifres vêm do cervo da mina.\n- Magia nova: muito mais mana e preços maiores. Invocações gastam mana enquanto estão ativas.\n- Águia Mecânica para o Caçador, o Hipogrifo livre para todos e alianças para quem quiser casar.",
-  "assinatura_novidades": "gEgWEG3ucagX1x1C5z7BJ41mtJ442aS2KQKuRyZKlAd5cnG814jgEqJ+fsKfz1c43xVS4ymtXaoSEx/W71CrDw=="
+  "versao": "2.27.0",
+  "sha256": "5a88ba45e504ff1183a522906dd678e94b59196cfd7dd2c31db780d6ff559192",
+  "assinatura": "6eWgjvGL9tkSrJj6OwaMY3V1L70oCFEkJ/U+rFI+ZyoU57TGUACk3fi0zFuWTP6UgZaPKdYPnm0AsQUT/AGnCw==",
+  "novidades": "- Ferreiro: derreta os blocos brutos, bata o metal no ritmo certo e monte as peças na bigorna, com nome e assinatura. Armas, escudos e armaduras novas, de cobre a Cronita.\n- Frio, calor e sede: o inverno congela, a mina esquenta a cada andar e o cantil virou companheiro. Fogo e armadura ajudam no frio, e a de couro é a melhor.\n- Lavoura: regadores e aspersores por nível, fertilizantes, Vidro de Estufa novo e plantas que dão de novo depois da colheita.\n- Pesca com minigame: cada peixe tem a sua dificuldade.\n- Minerador nível 3, e a neve agora se acumula por cima dos blocos no inverno.\n- A Mira do Elfo dura 15 segundos e agora vale também para balas. Sem fôlego, não dá para correr nem pular.\n- /deitar para quem quiser descansar.",
+  "assinatura_novidades": "ffbA+G5sc8KRTUuLMD37HN7KMNm0MuWsMU4aKulL6+JG/U8r/5wQDmZ4G+XlCet2w0aX54EbcRAWomVdQy8VDA=="
 }
